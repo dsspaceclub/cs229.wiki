@@ -1,17 +1,5 @@
 Welcome to the cs229 wiki!
 
-ML-advice.pdf
-
-cs229-cvxopt.pdf
-
-cs229-cvxopt2.pdf
-
-cs229-gp.pdf
-
-cs229-hmm.pdf
-
-cs229-linalg.pdf
-
 cs229-notes1.pdf
 
 cs229-notes10.pdf
@@ -39,3 +27,15 @@ cs229-notes8.pdf
 cs229-notes9.pdf
 
 cs229-prob.pdf
+
+ML-advice.pdf
+
+cs229-cvxopt.pdf
+
+cs229-cvxopt2.pdf
+
+cs229-gp.pdf
+
+cs229-hmm.pdf
+
+cs229-linalg.pdf
